@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JETOUR avtomobillari — zamonaviy avtomobil tanlash va test drive.">
+    <title>JETOUR | Drive Your Future</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">JETOUR<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#models">Modellar</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#register">Ro‘yxatdan o‘tish</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+
+        <a href="#testdrive" class="nav-btn">Test Drive</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menyuni ochish">☰</button>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+        <p class="eyebrow">DISCOVER YOUR JOURNEY</p>
+        <h1 id="heroTitle">JETOUR T1</h1>
+        <p id="heroDescription">
+            Har bir yo‘l — yangi imkoniyat.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#models" class="primary-btn">Modellarni ko‘rish</a>
+            <a href="#testdrive" class="outline-btn">Test Drive</a>
+        </div>
+    </div>
+
+    <div class="hero-car">
+        <img id="heroImage"
+        src="https://www.jetour.com.uz/uploads/model-show/6965c1cc02e96_1768276428.webp"
+        alt="JETOUR T1 avtomobili">
+    </div>
+
+    <div class="carousel-controls">
+        <button id="prevSlide" aria-label="Oldingi slayd">←</button>
+        <span id="slideNumber">01 / 05</span>
+        <button id="nextSlide" aria-label="Keyingi slayd">→</button>
+    </div>
+</section>
+
+<section class="models section" id="models">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow">OUR COLLECTION</p>
+            <h2>JETOUR MODELLARI</h2>
+            <p>O‘zingizga mos avtomobilni tanlang.</p>
+        </div>
+
+        <div class="model-grid">
+
+            <article class="model-card">
+                <div class="model-image">
+                    <img src="https://www.jetour.com.uz/uploads/model-show/6965c1cc02e96_1768276428.webp" alt="JETOUR T1">
+                </div>
+                <div class="model-info">
+                    <span>NEW GENERATION</span>
+                    <h3>JETOUR T1</h3>
+                    <p>Zamonaviy dizayn va qulaylik.</p>
+                    <button class="order-btn" data-model="JETOUR T1">Buyurtma berish ↗</button>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image">
+                    <img src="https://www.jetour.com.uz/uploads/model-show/6965c1c47cfe5_1768276420.webp" alt="JETOUR T2">
+                </div>
+                <div class="model-info">
+                    <span>ADVENTURE SUV</span>
+                    <h3>JETOUR T2</h3>
+                    <p>Sarguzashtlar uchun yaratilgan.</p>
+                    <button class="order-btn" data-model="JETOUR T2">Buyurtma berish ↗</button>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image">
+                    <img src="https://www.jetour.com.uz/uploads/model-show/6a7d621369927_1786602003.png" alt="JETOUR DASHING">
+                </div>
+                <div class="model-info">
+                    <span>URBAN STYLE</span>
+                    <h3>JETOUR DASHING</h3>
+                    <p>Shahar hayoti uchun zamonaviy krossover.</p>
+                    <button class="order-btn" data-model="JETOUR DASHING">Buyurtma berish ↗</button>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image">
+                    <img src="https://www.jetour.com.uz/uploads/model-show/6a7d624d45390_1786602061.png" alt="JETOUR X70 Plus">
+                </div>
+                <div class="model-info">
+                    <span>FAMILY COMFORT</span>
+                    <h3>JETOUR X70+</h3>
+                    <p>Oilaviy sayohatlar uchun keng avtomobil.</p>
+                    <button class="order-btn" data-model="JETOUR X70+">Buyurtma berish ↗</button>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image">
+                    <img src="https://www.jetour.com.uz/uploads/model-show/6a7af5f4d3f63_1786443252.webp" alt="JETOUR X50 Plus">
+                </div>
+                <div class="model-info">
+                    <span>COMPACT SUV</span>
+                    <h3>JETOUR X50+</h3>
+                    <p>Shahar va kundalik hayot uchun.</p>
+                    <button class="order-btn" data-model="JETOUR X50+">Buyurtma berish ↗</button>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <div class="container about-content">
+        <div>
+            <p class="eyebrow">ABOUT JETOUR</p>
+            <h2>YANGI YO‘LLAR.<br>YANGI IMKONIYATLAR.</h2>
+            <p>
+                JETOUR — zamonaviy dizayn, texnologiya va sayohat
+                ruhini birlashtirgan avtomobil brendi.
+                Har bir safaringizni unutilmas qiling.
+            </p>
+            <a href="#models" class="primary-btn">Modellar bilan tanishing</a>
+        </div>
+        <div class="about-image">
+            <img src="https://www.jetour.com.uz/uploads/model-show/6965c1c47cfe5_1768276420.webp" alt="JETOUR T2">
+        </div>
+    </div>
+</section>
+
+<section class="register section" id="register">
+    <div class="container form-container">
+        <div class="section-heading">
+            <p class="eyebrow">JOIN JETOUR</p>
+            <h2>RO‘YXATDAN O‘TISH</h2>
+            <p>Shaxsiy ma'lumotlaringizni kiriting.</p>
+        </div>
+
+        <form id="registerForm" class="main-form">
+            <input type="text" placeholder="To‘liq ismingiz" required>
+            <input type="tel" placeholder="+998 90 123 45 67" required>
+            <input type="email" placeholder="Email manzilingiz" required>
+            <input type="password" placeholder="Parol yarating" minlength="6" required>
+            <button type="submit" class="primary-btn">Ro‘yxatdan o‘tish</button>
+        </form>
+    </div>
+</section>
+
+<section class="order section" id="order">
+    <div class="container form-container">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR NEXT CAR</p>
+            <h2>BUYURTMA BERISH</h2>
+            <p>O‘zingiz istagan JETOUR modelini tanlang.</p>
+        </div>
+
+        <form id="orderForm" class="main-form">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="tel" placeholder="Telefon raqamingiz" required>
+            <select id="orderModel" required>
+                <option value="">Avtomobil modelini tanlang</option>
+                <option>JETOUR T1</option>
+                <option>JETOUR T2</option>
+                <option>JETOUR DASHING</option>
+                <option>JETOUR X70+</option>
+                <option>JETOUR X50+</option>
+            </select>
+            <textarea placeholder="Qo‘shimcha izoh..." rows="4"></textarea>
+            <button type="submit" class="primary-btn">Buyurtma yuborish</button>
+        </form>
+    </div>
+</section>
+
+<section class="testdrive section" id="testdrive">
+    <div class="container testdrive-content">
+        <div>
+            <p class="eyebrow">EXPERIENCE JETOUR</p>
+            <h2>HAYDAB KO‘RING.<br>HIS QILING.</h2>
+            <p>JETOUR avtomobilini test-drive orqali yaqindan tanishing.</p>
+        </div>
+
+        <form id="testDriveForm" class="main-form">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="tel" placeholder="Telefon raqamingiz" required>
+            <select required>
+                <option value="">Modelni tanlang</option>
+                <option>JETOUR T1</option>
+                <option>JETOUR T2</option>
+                <option>JETOUR DASHING</option>
+                <option>JETOUR X70+</option>
+                <option>JETOUR X50+</option>
+            </select>
+            <input type="date" id="driveDate" required>
+            <button type="submit" class="primary-btn">Test Drive band qilish</button>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer" id="contact">
+    <div class="container footer-content">
+        <div>
+            <a href="#home" class="logo">JETOUR<span>.</span></a>
+            <p>Discover your journey.</p>
+        </div>
+        <div>
+            <h4>Tezkor havolalar</h4>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#models">Modellar</a>
+            <a href="#testdrive">Test Drive</a>
+        </div>
+        <div>
+            <h4>Aloqa</h4>
+            <p>+998 78 120 55 44</p>
+            <p>info@jetour.com.uz</p>
+            <p>Toshkent, Furqat ko‘chasi 18</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 JETOUR. Barcha huquqlar himoyalangan.
+    </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
